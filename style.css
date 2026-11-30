@@ -1,0 +1,384 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 16px;
+}
+
+body {
+    background: linear-gradient(135deg, #eaf1fb 0%, #dce8f8 100%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.content {
+    max-width: 410px;
+    width: calc(100% - 30px);
+    margin: 65px auto 20px;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 30px rgba(24, 55, 100, 0.10),
+                0 2px 8px rgba(0, 0, 0, 0.04);
+    padding: 30px;
+    border: 1px solid rgba(220, 230, 245, 0.8);
+}
+
+/* Heading */
+.content h1 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 650;
+    letter-spacing: -0.6px;
+    margin: 0 0 15px 0;
+    color: #1c2b45;
+}
+
+.content h1 .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #1877f2;
+    margin-left: 5px;
+    font-size: 14px;
+}
+
+.content h1 .icon svg {
+    fill: #fff;
+}
+
+/* Login description */
+.content .login-txt {
+    margin: 0;
+    padding: 15px 0 25px 0;
+    color: #606f85;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Facebook login button */
+.content .facebook-login-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #1877f2;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+    box-shadow: 0 3px 8px rgba(24, 119, 242, 0.18);
+}
+
+.content .facebook-login-btn .icon {
+    display: inline-flex;
+    height: 100%;
+    padding: 15px 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #1668d5;
+    margin-right: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.content .facebook-login-btn .icon svg {
+    fill: #fff;
+}
+
+.content .facebook-login-btn:hover {
+    background-color: #0866ff;
+    box-shadow: 0 5px 14px rgba(24, 119, 242, 0.25);
+    transform: translateY(-1px);
+}
+
+.content .facebook-login-btn:hover .icon {
+    background-color: #0759d1;
+}
+
+.content .facebook-login-btn:active {
+    transform: translateY(0);
+}
+
+/* Profile picture */
+.content .profile-picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0 25px 0;
+}
+
+.content .profile-picture img {
+    width: 100%;
+    max-width: 105px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #e8f1ff;
+    box-shadow: 0 3px 12px rgba(24, 119, 242, 0.12);
+}
+
+/* Profile details */
+.content .profile-details {
+    display: flex;
+    flex-flow: column;
+    padding: 10px 0;
+}
+
+.content .profile-details > div {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #edf0f5;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+}
+
+.content .profile-details > div .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #edf4ff;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.content .profile-details > div .icon svg {
+    fill: #1877f2;
+}
+
+.content .profile-details > div strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #344054;
+}
+
+.content .profile-details > div:last-child {
+    border-bottom: none;
+}
+
+/* Logout button */
+.content .logout-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #e55353;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.content .logout-btn .icon {
+    display: inline-flex;
+    height: 100%;
+    padding: 15px 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #d94343;
+    margin-right: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.content .logout-btn .icon svg {
+    fill: #fff;
+}
+
+.content .logout-btn:hover {
+    background-color: #d93636;
+    box-shadow: 0 4px 12px rgba(217, 54, 54, 0.18);
+    transform: translateY(-1px);
+}
+
+.content .logout-btn:hover .icon {
+    background-color: #c92f2f;
+}
+
+.content .logout-btn:active {
+    transform: translateY(0);
+}
+
+/* Keyboard accessibility */
+.content a:focus-visible {
+    outline: 3px solid rgba(24, 119, 242, 0.35);
+    outline-offset: 3px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .content {
+        margin-top: 35px;
+        padding: 24px 20px;
+    }
+
+    .content h1 {
+        font-size: 23px;
+    }
+}
+.content .profile-details > div .wrap {
+    min-width: 0;
+    word-break: break-word;
+}
+/* ===== Grouped profile layout ===== */
+.content .profile-groups {
+    display: flex;
+    flex-flow: column;
+    gap: 22px;
+    padding: 10px 0 20px;
+}
+
+.content .group h2 {
+    margin: 0 0 6px 0;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #1877f2;
+}
+
+.content .group .row {
+    display: flex;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.content .group .row:last-child {
+    border-bottom: none;
+}
+
+.content .group .row .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #edf4ff;
+    margin-right: 15px;
+}
+
+.content .group .row .icon i {
+    font-size: 14px;
+    color: #1877f2;
+}
+
+.content .group .row .wrap {
+    flex: 1;
+    min-width: 0;
+    word-break: break-word;
+}
+
+.content .group .row strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #344054;
+    margin-bottom: 2px;
+}
+
+.content .group .row span {
+    font-size: 14px;
+    color: #1c2b45;
+}
+
+.content .group .row a {
+    font-size: 14px;
+    color: #1877f2;
+    text-decoration: none;
+}
+
+.content .group .row a:hover {
+    text-decoration: underline;
+}
+
+.content .group .row .muted {
+    color: #8a97ab;
+    font-size: 13px;
+}
+
+/* Chips (friends, likes, permissions) */
+.content .group .row .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.content .group .row .chip {
+    background-color: #edf4ff;
+    color: #1c2b45;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+.content .group .row .chip.ok {
+    background-color: #e6f6ec;
+    color: #1b7a3d;
+}
+
+.content .group .row .chip.no {
+    background-color: #fdeaea;
+    color: #b42318;
+}
+
+/* Photo thumbnails */
+.content .group .row .thumbs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.content .group .row .thumbs img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #edf0f5;
+}
+
+/* Posts and videos list */
+.content .group .row .post-list {
+    list-style: none;
+    margin: 6px 0 0 0;
+    padding: 0;
+}
+
+.content .group .row .post-list li {
+    font-size: 14px;
+    color: #1c2b45;
+    padding: 6px 0;
+    border-top: 1px dashed #edf0f5;
+}
+
+.content .group .row .post-list li:first-child {
+    border-top: none;
+}
+
+.content .group .row .post-list small {
+    display: block;
+    font-size: 12px;
+    color: #8a97ab;
+}
