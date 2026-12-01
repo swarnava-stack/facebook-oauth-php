@@ -3,7 +3,7 @@
 session_start();
 // Update the following variables
 $facebook_oauth_app_id = '1437987601808352';
-$facebook_oauth_app_secret = '77307bf68febd0e42981df50a7379ee6';
+$facebook_oauth_app_secret = ;
 // Must be the direct URL to the facebook-oauth.php file
 $facebook_oauth_redirect_uri = 'http://localhost/swarnava/FACEBOOK%20LOGIN/facebook-oauth.php';
 $facebook_oauth_version = 'v26.0';
